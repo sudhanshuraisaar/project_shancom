@@ -1,0 +1,667 @@
+DEVELOP A COMPLETE ENTERPRISE-GRADE SOFTWARE COMPANY WEBSITE FOR "SHANCOM"
+
+Company Website:
+https://shancom.in
+
+Tech Stack Requirements:
+
+* Frontend: React.js + Vite
+* Styling: Tailwind CSS
+* Animations: Framer Motion + GSAP
+* Icons: Lucide React
+* Backend: Node.js + Express.js
+* Database: MongoDB
+* Authentication: JWT
+* File Upload: Multer + Cloudinary
+* Email: Nodemailer
+* Deployment Ready
+* Fully Mobile Responsive
+* SEO Optimized
+* Production Grade Architecture
+
+====================================================
+MAIN GOAL
+=========
+
+Build a HIGH-END MODERN SOFTWARE COMPANY WEBSITE similar to world-class tech product companies like:
+
+* Stripe
+* Vercel
+* Linear
+* Notion
+* OpenAI
+* Framer
+
+The website should look:
+
+* Futuristic
+* Premium
+* Enterprise-grade
+* AI-powered
+* SaaS-style
+* Clean modern UI
+* Stunning animations
+* Smooth interactions
+* Mobile-first responsive
+
+The company focuses on:
+
+* Software Development
+* AI Solutions
+* SaaS Products
+* Web Applications
+* Mobile Apps
+* Cloud Solutions
+* Enterprise Platforms
+* AI Automation
+* Product Engineering
+
+====================================================
+IMPORTANT UI/UX REQUIREMENTS
+============================
+
+Use:
+
+* Glassmorphism
+* Modern gradients
+* Dark mode support
+* Animated backgrounds
+* Smooth scrolling
+* Hover animations
+* Parallax effects
+* Interactive cards
+* Floating elements
+* Animated counters
+* Section transitions
+* Motion effects
+* Loading animations
+* Skeleton loaders
+* Responsive layouts
+* Professional typography
+
+The design should feel:
+
+* Premium
+* Corporate
+* Startup modern
+* AI futuristic
+
+====================================================
+COLOR PALETTE
+=============
+
+Primary:
+
+* Indigo
+* Purple
+* Blue gradients
+
+Dark Theme:
+
+* #0F172A
+* #111827
+* #020617
+
+Accent:
+
+* Cyan
+* Violet
+* Neon blue
+
+====================================================
+FULL WEBSITE STRUCTURE
+======================
+
+CREATE ALL PAGES AND COMPONENTS BELOW.
+
+====================================================
+
+1. HOME PAGE
+   ====================================================
+
+Include:
+
+1. Hero Section
+
+* Animated headline
+* Company tagline
+* CTA buttons
+* Dashboard/product mockups
+* Floating tech icons
+* Animated gradient background
+
+2. Trusted Companies Section
+
+* Client logos
+* Infinite slider animation
+
+3. Services Section
+
+* Interactive service cards
+* Hover effects
+* Animated icons
+
+4. Products Section
+
+* SaaS products
+* AI platforms
+* ERP/CRM systems
+
+5. Technology Stack
+
+* Frontend
+* Backend
+* Cloud
+* AI/ML
+* Databases
+* DevOps
+
+6. Portfolio Showcase
+
+* Real projects
+* Categories
+* Filtering system
+
+7. Case Studies
+
+* Problem
+* Solution
+* Result
+* Metrics
+
+8. Development Process
+
+* Requirement gathering
+* Design
+* Development
+* Testing
+* Deployment
+* Maintenance
+
+9. Industries Served
+
+* Healthcare
+* FinTech
+* EdTech
+* Logistics
+* Retail
+* Enterprise
+
+10. Statistics Section
+
+* Projects delivered
+* Clients
+* Developers
+* Success rates
+
+11. Testimonials
+
+* Carousel
+* Client reviews
+* Video testimonials
+
+12. Pricing Section
+
+* MVP development
+* Dedicated developers
+* SaaS packages
+* AI integration pricing
+
+13. FAQ Section
+
+14. Contact Section
+
+15. Newsletter Section
+
+====================================================
+2. ABOUT PAGE
+=============
+
+Include:
+
+* Company overview
+* Mission
+* Vision
+* Core values
+* Company timeline
+* Innovation culture
+* Why choose Shancom
+* Team introduction
+* Global reach
+* Awards and certifications
+
+====================================================
+3. SERVICES PAGE
+================
+
+Create detailed sections for:
+
+* Web Development
+* Mobile App Development
+* AI/ML Solutions
+* SaaS Development
+* Cloud Solutions
+* DevOps
+* UI/UX Design
+* API Development
+* Enterprise Software
+* AI Agent Systems
+* Data Analytics
+* Cybersecurity
+
+Each service should include:
+
+* Description
+* Features
+* Benefits
+* Process
+* Technologies used
+* CTA buttons
+
+====================================================
+4. PRODUCTS PAGE
+================
+
+Include:
+
+* Product listings
+* Product detail pages
+* Screenshots
+* Features
+* Pricing
+* Demo buttons
+* Product comparisons
+* Product categories
+
+====================================================
+5. PORTFOLIO PAGE
+=================
+
+Include:
+
+* Project filtering
+* Categories
+* Project cards
+* Screenshots
+* Tech stack used
+* Project details modal
+* Case study pages
+
+====================================================
+6. CAREERS PAGE
+===============
+
+VERY IMPORTANT.
+
+Create a COMPLETE JOB PORTAL SYSTEM.
+
+Include:
+
+1. Careers Hero Section
+
+2. Why Join Shancom
+
+3. Company Culture
+
+4. Employee Benefits
+
+5. Open Positions
+
+6. Internship Programs
+
+7. Fresher Hiring
+
+8. Experienced Hiring
+
+9. Campus Hiring
+
+10. Freelance Opportunities
+
+11. Remote Opportunities
+
+12. Hiring Process
+
+13. Employee Testimonials
+
+14. Life at Shancom Gallery
+
+15. FAQ
+
+16. HR Contact Section
+
+====================================================
+JOB PORTAL FEATURES
+===================
+
+Create complete job management system.
+
+Job Categories:
+
+* React Developer
+* Node.js Developer
+* Full Stack Developer
+* AI Engineer
+* ML Engineer
+* UI/UX Designer
+* DevOps Engineer
+* QA Engineer
+* Python Developer
+* MERN Developer
+* Data Analyst
+
+Internship Categories:
+
+* React Intern
+* AI Intern
+* ML Intern
+* UI/UX Intern
+* Python Intern
+* Marketing Intern
+
+Each Job Card Should Include:
+
+* Title
+* Experience
+* Salary
+* Skills
+* Location
+* Employment type
+* Remote/Hybrid tag
+* Apply button
+
+====================================================
+JOB APPLICATION SYSTEM
+======================
+
+Create:
+
+* Resume upload
+* Cover letter upload
+* LinkedIn field
+* GitHub field
+* Portfolio field
+* Skills field
+* Experience field
+
+Create backend APIs:
+
+* Add jobs
+* Edit jobs
+* Delete jobs
+* Apply for jobs
+* Store applicants
+* Resume upload
+* HR dashboard
+* Download resumes
+
+====================================================
+ADMIN DASHBOARD
+===============
+
+Create secure admin dashboard.
+
+Admin Features:
+
+* Admin login
+* JWT authentication
+* Manage jobs
+* Manage applicants
+* Manage services
+* Manage portfolio
+* Manage blogs
+* Manage testimonials
+* Manage contacts
+* Analytics dashboard
+
+====================================================
+7. BLOG PAGE
+============
+
+Create:
+
+* Blog listing
+* Categories
+* Blog detail pages
+* Search functionality
+* Related articles
+* SEO optimization
+
+Topics:
+
+* AI
+* React
+* Node.js
+* SaaS
+* Cloud
+* DevOps
+* LLMs
+* AI agents
+
+====================================================
+8. CONTACT PAGE
+===============
+
+Include:
+
+* Contact form
+* Google maps
+* Office location
+* WhatsApp integration
+* Email integration
+* Calendly booking
+* Live chat UI
+
+====================================================
+9. NAVBAR
+=========
+
+Create:
+
+* Sticky navbar
+* Glassmorphism navbar
+* Mega menu
+* Mobile menu
+* Dark mode toggle
+* Animated transitions
+
+Navbar links:
+
+* Home
+* About
+* Services
+* Products
+* Portfolio
+* Careers
+* Blog
+* Contact
+
+====================================================
+10. FOOTER
+==========
+
+Include:
+
+* Quick links
+* Services
+* Careers links
+* Social media
+* Technologies
+* Newsletter
+* Privacy policy
+* Terms
+* Copyright
+
+====================================================
+ADVANCED FEATURES
+=================
+
+Add:
+
+* AI chatbot UI
+* AI assistant section
+* Interactive animations
+* 3D visuals
+* Animated gradients
+* Infinite scrolling sections
+* Testimonials slider
+* Smooth scroll effects
+* Mouse tracking effects
+* Dynamic counters
+* Animated cards
+* Video backgrounds
+* Skeleton loading
+* Toast notifications
+* SEO meta tags
+* Sitemap
+* Robots.txt
+* Open Graph tags
+
+====================================================
+PERFORMANCE OPTIMIZATION
+========================
+
+Implement:
+
+* Lazy loading
+* Code splitting
+* SEO optimization
+* Image optimization
+* Responsive images
+* Accessibility
+* Fast loading
+* Lighthouse optimization
+
+====================================================
+MOBILE RESPONSIVE REQUIREMENTS
+==============================
+
+Ensure:
+
+* Mobile-first design
+* Tablet responsiveness
+* Touch-friendly UI
+* Responsive typography
+* Responsive grids
+* Hamburger menu
+* Optimized performance
+
+====================================================
+BACKEND REQUIREMENTS
+====================
+
+Create:
+
+* REST APIs
+* MVC architecture
+* Middleware
+* JWT auth
+* Role-based access
+* MongoDB schemas
+* Validation
+* Error handling
+* Logging
+* File uploads
+* Email notifications
+
+====================================================
+DATABASE COLLECTIONS
+====================
+
+Create MongoDB models for:
+
+* Users
+* Admins
+* Jobs
+* Applicants
+* Blogs
+* Services
+* Portfolio
+* Testimonials
+* Contacts
+* Newsletter subscribers
+
+====================================================
+FOLDER STRUCTURE
+================
+
+Generate:
+
+* Complete frontend structure
+* Complete backend structure
+* Reusable components
+* Hooks
+* Context APIs
+* Services folder
+* API integrations
+* Environment configs
+
+====================================================
+EXTRA REQUIREMENTS
+==================
+
+Generate:
+
+* README.md
+* Installation steps
+* Environment variables
+* API documentation
+* Deployment guide
+* Docker support
+* Production configs
+
+====================================================
+TECHNICAL IMPLEMENTATION
+========================
+
+Frontend:
+
+* React.js
+* Vite
+* Tailwind CSS
+* Framer Motion
+* Axios
+* React Router DOM
+* Zustand or Redux Toolkit
+
+Backend:
+
+* Node.js
+* Express.js
+* MongoDB
+* Mongoose
+* JWT
+* Multer
+* Cloudinary
+* Nodemailer
+* bcrypt
+
+====================================================
+FINAL OUTPUT REQUIREMENTS
+=========================
+
+Generate:
+
+* Complete frontend code
+* Complete backend code
+* Production-ready architecture
+* Fully responsive design
+* Modern animations
+* Realistic dummy content
+* Professional UI
+* SEO optimized pages
+* Clean reusable code
+* Component-based structure
+
+DO NOT GENERATE BASIC DESIGN.
+
+Generate a PREMIUM WORLD-CLASS SOFTWARE COMPANY WEBSITE with ENTERPRISE QUALITY UI/UX and MODERN PRODUCT COMPANY EXPERIENCE.
+
+The output should feel like:
+
+* Stripe
+* OpenAI
+* Vercel
+* Linear
+* Notion
+
+with modern SaaS aesthetics and AI-company branding.
